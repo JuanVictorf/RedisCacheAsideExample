@@ -1,0 +1,7 @@
+/home/juanvictorf/projetosDev/ProjetoRedis/src/main/java/com/example/redis/projetoredis/service/CacheService.java
+/home/juanvictorf/projetosDev/ProjetoRedis/src/main/java/com/example/redis/projetoredis/model/Config.java
+/home/juanvictorf/projetosDev/ProjetoRedis/src/main/java/com/example/redis/projetoredis/model/CacheItem.java
+/home/juanvictorf/projetosDev/ProjetoRedis/src/main/java/com/example/redis/projetoredis/controller/CacheController.java
+/home/juanvictorf/projetosDev/ProjetoRedis/src/main/java/com/example/redis/ProjetoRedisApplication.java
+/home/juanvictorf/projetosDev/ProjetoRedis/src/main/java/com/example/redis/projetoredis/repository/ConfigRepository.java
+/home/juanvictorf/projetosDev/ProjetoRedis/src/main/java/com/example/redis/projetoredis/config/RedisConfig.java

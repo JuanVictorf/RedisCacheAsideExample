@@ -1,0 +1,7 @@
+com/example/redis/projetoredis/model/CacheItem.class
+com/example/redis/projetoredis/config/RedisConfig.class
+com/example/redis/projetoredis/controller/CacheController.class
+com/example/redis/projetoredis/model/Config.class
+com/example/redis/projetoredis/service/CacheService.class
+com/example/redis/ProjetoRedisApplication.class
+com/example/redis/projetoredis/repository/ConfigRepository.class
