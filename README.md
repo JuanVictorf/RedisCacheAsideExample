@@ -398,10 +398,4 @@ mvn spring-boot:run 2>&1 | head -30
 # Verificar se Redis e PostgreSQL estão rodando antes de iniciar a app
 ```
 
-## Próximos Passos (Expansão)
-
-1. Adicionar `@Cacheable` do Spring Cache para automatizar o padrão
-2. Implementar cache distribuído com Redisson
-3. Adicionar métricas com Micrometer/Prometheus (hits/misses ratio)
-4. Criar testes de integração com Testcontainers
-5. Dockerizar a aplicação completa com `spring-boot:build-image`
+ completa com `spring-boot:build-image`
